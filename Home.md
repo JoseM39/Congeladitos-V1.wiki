@@ -1,11 +1,11 @@
-## Descripción:
+## Descripción
 Congeladitos-V1 es una aplicación web diseñada para gestionar un inventario de productos congelados. 
 Permite a los usuarios realizar operaciones como agregar productos, buscar información específica, 
 visualizar el inventario completo y realizar órdenes de compra. El sistema está construido con un 
 enfoque en la eficiencia, la usabilidad y la integración de tecnologías modernas para ofrecer una 
 solución robusta y fácil de usar.
 
-## Problemática:
+## Problemática
 La gestión manual de inventarios puede ser ineficiente y propensa a errores, especialmente en negocios 
 pequeños que no cuentan con herramientas digitales. Entre los problemas principales se encuentran:
 
@@ -13,7 +13,7 @@ pequeños que no cuentan con herramientas digitales. Entre los problemas princip
 2. Falta de mecanismos para manejar solicitudes de acceso o inventarios.
 3. Imposibilidad de realizar búsquedas rápidas y generar órdenes directamente desde el sistema.
 
-## Solución:
+## Solución
 Congeladitos-V1 ofrece una solución digital completa para la gestión de inventarios. Sus características 
 principales incluyen:
 
@@ -23,7 +23,7 @@ principales incluyen:
 4. Ordenar productos: Permite reducir las cantidades disponibles al registrar una orden de compra.
 5. Gestión de accesos: Sistema de inicio de sesión para garantizar que solo usuarios autorizados puedan operar la aplicación.
 
-## Arquitectura: 
+## Arquitectura
 Para ejecutar esta aplicación, se requiere el siguiente entorno:
 1. Java 17: Lenguaje de programación principal.
 2. Jakarta Servlet API 5.0: Para la creación de servlets que gestionan la lógica de la aplicación.
