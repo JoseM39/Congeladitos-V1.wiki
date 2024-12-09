@@ -47,4 +47,4 @@ A continuación, se detallan las funcionalidades y mejoras planificadas para fut
 ### Despliegue en la nube:
 * Preparar la aplicación para ser desplegada en plataformas como AWS, Azure o Google Cloud.
 
-**Nota:** Si deseas contribuir con alguna de estas mejoras, revisa la [guía de contribución](https://github.com/JoseM39/Congeladitos-V1/wiki/_new#contribuci%C3%B3n).
+**Nota:** Si deseas contribuir con alguna de estas mejoras, revisa la [guía de contribución](https://github.com/JoseM39/Congeladitos-V1/wiki/Contribuci%C3%B3n).
